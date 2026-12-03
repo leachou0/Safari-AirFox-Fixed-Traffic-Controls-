@@ -1,0 +1,1 @@
+# Safari-Golden-Gate-for-Firefox
