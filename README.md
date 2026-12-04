@@ -1,7 +1,7 @@
 # Safari AirFox
 <br/>
 
-[Download](https://github.com/syhatimer/Safari-AirFox/releases/latest)
+<p align="center"><img src="assets/branding/release-badge.svg" alt="Release 1">
 
 <br/>
 
