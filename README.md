@@ -1,11 +1,10 @@
 # Safari AirFox
 <br/>
 
-<p align="center"><img src="assets/branding/release-badge.svg" alt="Release 1">
+<p align="center">[**Download**](#download) ·
+
 
 <br/>
-
-[**Download**](#download) ·
 
 ## Preview
 
