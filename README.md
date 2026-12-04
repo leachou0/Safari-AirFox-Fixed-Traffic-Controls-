@@ -12,7 +12,7 @@
   <img src="https://github.com/user-attachments/assets/331395b3-acf7-4af6-970a-31eb8b72f38e" width="100%" alt="Image 2" />
 </div>
 
-## Install
+## Install 
 
 1. Open Firefox, go to `about:profiles`, and click **Open Folder** next to *Root Directory* of the profile in use.
 2. Copy the `chrome` from folder [Release](RELEASE) into that profile folder. If a `chrome` folder already exists, rename it first to keep a backup.
