@@ -1,4 +1,4 @@
-# Safari Golden Gate theme for Firefox
+# Safari AirFox
 ## Preview
 
 <div align="center">
