@@ -1,7 +1,7 @@
 # Safari AirFox
 <br/>
 
-[**Download**](#download) ·
+[**Download**](#install) ·
 <br/>
 
 ## Preview
