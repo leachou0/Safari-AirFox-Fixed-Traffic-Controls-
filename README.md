@@ -1,7 +1,7 @@
 # Safari AirFox
 <br/>
 
-[![Latest release](https://img.shields.io/github/v/release/syhatimer/Safari-AirFox?style=for-the-badge&labelColor=0d1117)](https://github.com/syhatimer/Safari-AirFox/release)
+[![Latest release](https://img.shields.io/github/v/release/syhatimer/Safari-AirFox?style=for-the-badge&labelColor=0d1117)](https://github.com/syhatimer/Safari-AirFox/releases)
 [![Downloads]([https://img.shields.io/github/downloads/kushagrasinghx/BitChord/total?style=for-the-badge&labelColor=0d1117](https://img.shields.io/github/v/release/syhatimer/Safari-AirFox?style=for-the-badge&labelColor=0d1117))](https://github.com/syhatimer/Safari-AirFox/releases)
 
 <br/>
