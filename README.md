@@ -29,7 +29,7 @@ Create these Boolean preferences in `about:config` to modify the UI:
 
 | Preference | Description |
 | :--- | :--- |
-| `gwt.hover` | Enable hover animations |
+| `gwt.hover` | Enable hover animations (*available soon*) |
 | `gwt.atbc` | Enable compatibility with the Adaptive Tab Bar Colour extension |
 
 ### For toolbar colours that follow each website, install **Adaptive Tab Bar Colour** from addons.mozilla.org:
