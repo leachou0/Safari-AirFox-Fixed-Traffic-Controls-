@@ -10,10 +10,8 @@
 ## Install
 
 1. Open Firefox, go to `about:profiles`, and click **Open Folder** next to *Root Directory* of the profile in use.
-2. Quit Firefox.
-3. Copy the `chrome` folder into that profile folder. If a `chrome` folder already exists, rename it first to keep a backup.
-
-4. Set the following preferences in `about:config`:
+2. Copy the `chrome` folder into that profile folder. If a `chrome` folder already exists, rename it first to keep a backup.
+3. Set the following preferences in `about:config`:
 
 | Preference | Value |
 | :--- | :--- |
@@ -23,7 +21,7 @@
 | `gfx.webrender.all` | `true` |
 | `gfx.webrender.enabled` | `true` |
 
-5. Restart Firefox.
+4. Restart Firefox.
 
 ## Customization
 
@@ -34,6 +32,8 @@ Create these Boolean preferences in `about:config` to modify the UI:
 | `gwt.hover` | Enable hover animations |
 | `gwt.atbc` | Enable compatibility with the Adaptive Tab Bar Colour extension |
 
+### For toolbar colours that follow each website, install **Adaptive Tab Bar Colour** from addons.mozilla.org:
+https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/
 
 ## Credits and licence
 - Made by [Syhatimer](https://github.com/syhatimer).
