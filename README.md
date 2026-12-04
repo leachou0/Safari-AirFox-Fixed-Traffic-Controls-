@@ -1,7 +1,7 @@
 # Safari AirFox
 <br/>
 
-<p align="center">[**Download**](#download) ·
+<p align="center"> [**Download**](#download) ·
 
 
 <br/>
