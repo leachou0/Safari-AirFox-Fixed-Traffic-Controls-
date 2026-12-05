@@ -1,4 +1,8 @@
 <h1 align="center">Safari AirFox</h1>
+<p align="center">
+  <i>A macOS-inspired Liquid Glass theme for Firefox.</i>
+</p>
+<img src="https://github.com/user-attachments/assets/114c2e96-a61a-4f37-8111-2089cf624f6d" />
 
 <p align="center">
   <i>A macOS-inspired Liquid Glass theme for Firefox.</i>
