@@ -20,7 +20,7 @@
 # Install 
 
 1. Open Firefox, go to `about:profiles`, and click **Open Folder** next to *Root Directory* of the profile in use.
-2. Copy the `chrome` from folder[Release](./Release) into that profile folder. If a `chrome` folder already exists, rename it first to keep a backup.
+2. Copy the `chrome` from folder [Release](../../releases/latest). into that profile folder. If a `chrome` folder already exists, rename it first to keep a backup.
 3. Set the following preferences in `about:config`:
 
 | Preference | Value |
