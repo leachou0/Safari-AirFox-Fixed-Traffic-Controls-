@@ -12,8 +12,6 @@
   <a href="#install"><img src="https://github.com/user-attachments/assets/28f89bb8-8363-480c-bf47-1fa16dc365d3" width="200" alt="Download" /></a>&nbsp;<a href="#customization"><img src="https://github.com/user-attachments/assets/324eebaf-a152-4cc7-a698-c1137c862912" width="200" alt="Customize" /></a>&nbsp;<a href="#credits-and-licence"><img src="https://github.com/user-attachments/assets/22499027-7e9d-47b0-83e9-38f733a33f81" width="300" alt="Credits and licence" /></a>
 </p>
 
----
-
 ## Preview
 
 <p align="center">
@@ -23,12 +21,6 @@
 
 
 
-
-
-<div align="center">
-  
-  <img src="https://github.com/user-attachments/assets/331395b3-acf7-4af6-970a-31eb8b72f38e" width="100%" alt="Image 2" />
-</div>
 
 ## Install 
 
