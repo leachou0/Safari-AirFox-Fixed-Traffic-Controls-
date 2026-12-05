@@ -1,14 +1,29 @@
 # Safari AirFox
 <br/>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9af63f14-e699-4bed-ac1d-2839ed8343e2" width="100%" alt="Safari AirFox Preview" />
+</p>
 
-[**Download**](#install) ·
-<br/>
+<p align="center">
+  <strong>A Safari-inspired experience for Firefox.</strong>
+  <br>
+  A clean, modern interface inspired by macOS.
+</p>
 
-## Preview
+<p align="center">
+  <a href="#install">Installation</a>
+  &nbsp;·&nbsp;
+  <a href="#preview">Preview</a>
+  &nbsp;·&nbsp;
+  <a href="#customization">Customization</a>
+</p>
+
+
+
+
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/9af63f14-e699-4bed-ac1d-2839ed8343e2" width="100%" alt="Image 1" />
-  <br><br>
+  
   <img src="https://github.com/user-attachments/assets/331395b3-acf7-4af6-970a-31eb8b72f38e" width="100%" alt="Image 2" />
 </div>
 
