@@ -13,12 +13,6 @@
 </p>
 
 
-# Preview
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/331395b3-acf7-4af6-970a-31eb8b72f38e" width="100%" alt="Safari AirFox with Adaptive Tab Bar Colour">
-</p>
-
 
 
 
@@ -50,6 +44,11 @@ Create these Boolean preferences in `about:config` to modify the UI:
 
 ### For toolbar colours that follow each website, install **Adaptive Tab Bar Colour** from addons.mozilla.org:
 https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/
+### <p align="center"> Preview
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/331395b3-acf7-4af6-970a-31eb8b72f38e" width="100%" alt="Safari AirFox with Adaptive Tab Bar Colour">
+</p>
 
 # Credits and licence
 - Made by [Syhatimer](https://github.com/syhatimer).
