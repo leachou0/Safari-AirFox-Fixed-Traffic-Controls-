@@ -1,22 +1,25 @@
-# Safari AirFox
-<br/>
+<h1 align="center">Safari AirFox</h1>
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9af63f14-e699-4bed-ac1d-2839ed8343e2" width="100%" alt="Safari AirFox Preview" />
+  <i>A macOS-inspired Liquid Glass theme for Firefox.</i>
 </p>
 
 <p align="center">
-  <strong>A Safari-inspired experience for Firefox.</strong>
-  <br>
-  A clean, modern interface inspired by macOS.
+  <img src="https://github.com/user-attachments/assets/9af63f14-e699-4bed-ac1d-2839ed8343e2" width="100%" alt="Safari AirFox Preview">
 </p>
 
 <p align="center">
-  <a href="#install">Installation</a>
-  &nbsp;·&nbsp;
-  <a href="#preview">Preview</a>
-  &nbsp;·&nbsp;
-  <a href="#customization">Customization</a>
+  <a href="#install"><img src="https://github.com/user-attachments/assets/28f89bb8-8363-480c-bf47-1fa16dc365d3" width="200" alt="Download" /></a>&nbsp;<a href="#customization"><img src="https://github.com/user-attachments/assets/324eebaf-a152-4cc7-a698-c1137c862912" width="200" alt="Customize" /></a>&nbsp;<a href="#credits-and-licence"><img src="https://github.com/user-attachments/assets/22499027-7e9d-47b0-83e9-38f733a33f81" width="300" alt="Credits and licence" /></a>
 </p>
+
+---
+
+## Preview
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/331395b3-acf7-4af6-970a-31eb8b72f38e" width="100%" alt="Safari AirFox with Adaptive Tab Bar Colour">
+</p>
+
 
 
 
