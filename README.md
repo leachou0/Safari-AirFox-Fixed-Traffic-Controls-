@@ -51,6 +51,6 @@ https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/
 </p>
 
 # Credits and licence
-- Made by [Syhatimer](https://github.com/syhatimer).
+- Made by [Syhatimer](https://github.com/syhatimer), with Idrinkalmondmilk (discord).
 - Based on [GWfox-T](https://github.com/akkva/GWfox-T) by akkva.
 - Licensed under the Mozilla Public License 2.0 - see [LICENSE](LICENSE).
