@@ -3851,10 +3851,16 @@ toolbarbutton.bookmark-item:not(.subviewbutton) {
 .titlebar-buttonbox .titlebar-max,
 .titlebar-buttonbox .titlebar-restore { order: 3 !important; }
 
+/* Only one green button at a time: zoom when the window is normal, restore
+   when it is maximized. Stated here so no display rule can show both. */
+:root:not([sizemode="maximized"]) .titlebar-buttonbox .titlebar-restore,
+:root[sizemode="maximized"] .titlebar-buttonbox .titlebar-max {
+  display: none !important;
+}
+
 .titlebar-buttonbox .titlebar-button {
   appearance: none !important;
   box-sizing: border-box !important;
-  display: block !important;
   width: var(--tl-size) !important;
   min-width: var(--tl-size) !important;
   height: var(--tl-size) !important;
