@@ -22,6 +22,7 @@ All changes are in [`chrome/userChrome.css`](chrome/userChrome.css). `userConten
 
 - **Traffic lights in macOS order.** The window buttons now go close, minimize, zoom (red, yellow, green). Before, they followed Windows' order (yellow, green, red).
 - **Green button when maximized.** The restore button Windows shows on a maximized window is now green like the zoom button. Before, it had no colour.
+- **Sharp, high-resolution lights.** The lights and their ×, − and zoom symbols are drawn as vector shapes instead of text and borders, so they stay crisp at any Windows display scaling. The green button shows macOS's two arrow triangles. To make the lights bigger, change `--tl-size` (default `12px`).
 - **Lights lined up with the toolbar.** They sit on the toolbar's centre line like Safari, with Safari's 8px spacing.
 - **Less empty space in the top bar.**
   - The toolbar starts right after the traffic lights (76px instead of 140px).
