@@ -3823,10 +3823,10 @@ toolbarbutton.bookmark-item:not(.subviewbutton) {
    Keeps Firefox's native buttons and actions; only their appearance changes. */
 .titlebar-buttonbox-container {
   position: fixed !important;
-  left: 7px !important;
+  left: 9px !important;
   right: auto !important;
   top: 0 !important;
-  height: 32px !important;
+  height: 52px !important; /* same as #nav-bar, so the lights sit on the toolbar's centre line like Safari */
   display: flex !important;
   align-items: center !important;
   z-index: 1000 !important;
@@ -3836,10 +3836,17 @@ toolbarbutton.bookmark-item:not(.subviewbutton) {
   display: flex !important;
   flex-direction: row !important;
   align-items: center !important;
-  gap: 7px !important;
+  gap: 8px !important;
   padding: 0 4px !important;
   margin: 0 !important;
 }
+
+/* macOS order: close (red), minimize (yellow), zoom (green).
+   Windows' native order is min, max/restore, close, so reorder them. */
+.titlebar-buttonbox .titlebar-close { order: 1 !important; }
+.titlebar-buttonbox .titlebar-min { order: 2 !important; }
+.titlebar-buttonbox .titlebar-max,
+.titlebar-buttonbox .titlebar-restore { order: 3 !important; }
 
 .titlebar-buttonbox .titlebar-button {
   appearance: none !important;
@@ -3878,7 +3885,8 @@ toolbarbutton.bookmark-item:not(.subviewbutton) {
   border-color: #dea123 !important;
 }
 
-.titlebar-buttonbox .titlebar-max {
+.titlebar-buttonbox .titlebar-max,
+.titlebar-buttonbox .titlebar-restore {
   background-color: #28c840 !important;
   border-color: #1aab29 !important;
 }
@@ -3905,7 +3913,8 @@ toolbarbutton.bookmark-item:not(.subviewbutton) {
   opacity: 1 !important;
 }
 
-.titlebar-buttonbox:hover .titlebar-max::before {
+.titlebar-buttonbox:hover .titlebar-max::before,
+.titlebar-buttonbox:hover .titlebar-restore::before {
   content: "+" !important;
   opacity: 1 !important;
 }
@@ -3947,4 +3956,44 @@ toolbarbutton.bookmark-item:not(.subviewbutton) {
   transform: scale(.94) !important;
   filter: brightness(.96) !important;
   transition-duration: 80ms !important;
+}
+
+
+/* ===== Safari-style compact top bar =====
+   Tightens the horizontal spacing of the toolbar and slims the tab strip.
+   Delete this block to go back to the original GWfox spacing. */
+
+/* Start the toolbar right after the traffic lights (they end at ~64px) instead of at 140px */
+#nav-bar {
+  padding-left: 76px !important;
+}
+
+/* Round toolbar buttons (sidebar, etc.): 8px side margins -> 3px */
+#nav-bar .toolbarbutton-1:not(#back-button, #forward-button, #stop-button, #reload-button, #PanelUI-menu-button, #nav-bar-overflow-button, #unified-extensions-button, #new-tab-button, #tabs-newtab-button, #alltabs-button, #fxa-toolbar-menu-button) {
+  margin-inline: 3px !important;
+}
+
+/* Back/forward pill: only the outer edges move, so the pill itself stays intact */
+#nav-bar #back-button {
+  margin-inline-start: 3px !important;
+}
+#nav-bar #back-button + #forward-button {
+  margin-inline-end: 4.5px !important;
+}
+
+/* Reload button */
+#nav-bar #stop-reload-button {
+  margin-inline: 3px !important;
+}
+
+/* Flexible spaces around the address bar: keep a little air, not a 100px+ hole */
+#nav-bar:not([customizing]) toolbarspring {
+  min-width: 8px !important;
+  max-width: 24px !important;
+}
+
+/* Slimmer tab strip, closer to Safari's tab bar */
+:root {
+  --tab-min-height: 30px !important;
+  --tab-margin-block: 3px !important;
 }
