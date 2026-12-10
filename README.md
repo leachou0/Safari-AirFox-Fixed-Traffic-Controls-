@@ -32,6 +32,15 @@ All changes are in [`chrome/userChrome.css`](chrome/userChrome.css). `userConten
 
   To get the original spacing back, delete the block marked `Safari-style compact top bar` at the end of `userChrome.css`.
 
+### Traffic lights: before and after
+
+Screenshots from Firefox on Windows 11, enlarged 4× with no smoothing so you can see the actual pixels.
+
+| Before | After |
+| :---: | :---: |
+| <img src="images/traffic-lights-before.png" width="320" alt="Traffic lights before: darker blurry rims and a highlight along the top"> | <img src="images/traffic-lights-after.png" width="340" alt="Traffic lights after: clean flat circles with a thin edge"> |
+| Thick, darker rims from a 0.5px border rounded to whole pixels | Clean circles with a thin edge, drawn as vector shapes |
+
 
 
 
