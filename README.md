@@ -76,7 +76,7 @@ https://addons.mozilla.org/firefox/addon/adaptive-tab-bar-colour/
 ### <p align="center"> Preview
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/331395b3-acf7-4af6-970a-31eb8b72f38e" width="100%" alt="Safari AirFox with Adaptive Tab Bar Colour">
+  <img src="https://github.com/leachou0/Safari-AirFox-Fixed-Traffic-Controls-/blob/7311eb73d4c7ef6f2fa6480ab98ee68c4e07afdd/images/previewgithub.png" width="100%" alt="Safari AirFox with Adaptive Tab Bar Colour">
 </p>
 
 # Credits and licence
